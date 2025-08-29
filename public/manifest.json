@@ -1,0 +1,35 @@
+{
+  "name": "ミルクタイム - 授乳記録管理アプリ",
+  "short_name": "ミルクタイム",
+  "description": "0歳児の授乳時間や量を簡単に記録・管理できるWEBアプリケーション",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#ec4899",
+  "background_color": "#f9fafb",
+  "scope": "/",
+  "categories": ["health", "lifestyle", "parenting"],
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshot-mobile.png",
+      "sizes": "375x812",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
